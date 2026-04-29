@@ -1,0 +1,122 @@
+body {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  background-image: linear-gradient(
+    to bottom,
+    rgb(18, 49, 107),
+    rgb(163, 200, 235)
+  );
+  color: rgb(243, 230, 189);
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  background-color: rgba(50, 39, 100, 0.5);
+  padding: 20px;
+  font-size: 24px;
+}
+
+/* SEÇÕES */
+section {
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+/* IMAGENS */
+img {
+  width: 200px;
+  height: 300px;
+  margin: 10px;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGENS HORIZONTAIS */
+.horizontal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.horizontal img {
+  width: 250px;
+  height: 190px;
+}
+
+/* VÍDEOS */
+video {
+  width: 500px;
+  max-width: 100%;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+iframe {
+  width: 500px;
+  height: 300px;
+  max-width: 100%;
+  border-radius: 10px;
+  border: none;
+}
+
+/* FORMULÁRIO */
+.formulario {
+  display: flex;
+  justify-content: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+}
+
+input,
+textarea,
+select {
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(50, 39, 100);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: rgb(80, 60, 150);
+}
+.ondas {
+  position: relative;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.ondas svg {
+  display: block;
+  width: 100%;
+  height: 150px;
+  animation: alternate 10s ease-in-out infinite;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.3);
+}
